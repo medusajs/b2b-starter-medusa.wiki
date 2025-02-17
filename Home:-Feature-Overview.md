@@ -28,7 +28,7 @@ Welcome to the official wiki for the Medusa Next.js B2B Starter Kit! This starte
 
 ### Demo
 
-[[Medusa B2B Starter Demo](https://medusa-b2b-starter.vercel.app/)](https://medusa-b2b-starter.vercel.app)
+[Medusa B2B Starter Demo](https://medusa-b2b-starter.vercel.app/)
 
 ## Key Features Explained
 
