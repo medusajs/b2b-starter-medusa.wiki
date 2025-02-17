@@ -1,6 +1,6 @@
 ## Overview
 
-Welcome to the official wiki for the Medusa Next.js B2B Starter Kit! This starter kit provides a robust foundation for building B2B e-commerce platforms with Medusa and Next.js. It includes common B2B e-commerce requirements and is designed to be easily adapted and extended.
+Welcome to the official wiki for the Medusa Next.js B2B Starter Kit! This starter kit provides a robust foundation for building B2B commerce platforms with Medusa and Next.js. It includes common B2B commerce requirements and is designed to be easily adapted and extended.
 
 ## Key Features
 
@@ -32,7 +32,7 @@ Welcome to the official wiki for the Medusa Next.js B2B Starter Kit! This starte
 
 ## Key Features Explained
 
-A detailed overview of the key features included in the Medusa B2B Starter template. These features are designed to address common B2B e-commerce requirements and can be easily adapted and extended.
+A detailed overview of the key features included in the Medusa B2B Starter template. These features are designed to address common B2B commerce requirements and can be easily adapted and extended.
 
 ### Modules
 
@@ -47,25 +47,62 @@ Key B2B modules include:
 **Company, Employee and Approval**
 
 ```mermaid
-erDiagram
-    Company ||--o{ Employee : "has many"
-    Employee ||--|| Customer : "has one"
-    Company ||--o{ Cart : "has many"
-    Company ||--|| ApprovalSettings : "has one"
-    Company ||--o{ CustomerGroup : "has many"
-    Cart ||--o{ Approval : "has many"
-    Cart ||--|| ApprovalStatus : "has one"
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart LR
+    subgraph "Legend"
+      C["Core Module"]:::core;
+      M["Custom Module"]:::custom;
+    end
+    subgraph " "
+	    Company -->|has many| Employee
+	    Employee -->|has one| Customer
+	    Company -->|has many| Cart
+	    Company -->|has one| ApprovalSettings
+	    Company -->|has many| CustomerGroup
+	    Cart -->|has many| Approval
+	    Cart -->|has one| ApprovalStatus
+    end
+
+    %% Core entities with purple background
+    classDef core fill:#6D28D9,stroke:#B3B3B3,stroke-width:1px,color:#EDE9FE;
+    class Customer core;
+    class Cart core;
+    class CustomerGroup core;
+
+    %% Custom entities with gray background
+    classDef custom fill:#3B3B3B,stroke:#B3B3B3,stroke-width:1px,color:#F5F5F5;
+    class Employee custom;
+    class ApprovalSettings custom;
+    class Approval custom;
+    class ApprovalStatus custom;
+    class Company custom;
+
 ```
 
 **Quotes**
 
 ```mermaid
-erDiagram
-    Quote ||--o{ Order : "has one"
-    Quote ||--o{ Cart : "has one"
-    Quote ||--o{ OrderChange : "has one"
-    Quote ||--o{ User : "has one"
-    Quote ||--o{ Customer : "has one"
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart LR
+    subgraph "Legend"
+        C["Core Module"]:::core;
+        M["Custom Module"]:::custom;
+    end
+    subgraph " "
+        Quote --> |has one| Order
+        Quote --> |has one| Cart
+        Quote --> |has one| OrderChange
+        Quote --> |has one| User
+        Quote --> |has one| Customer
+    end
+
+%% Core entities with purple background
+classDef core fill:#6D28D9,stroke:#B3B3B3,stroke-width:1px,color:#EDE9FE;
+class Order,Customer,Cart,User,C core;
+
+%% Custom entities with gray background
+classDef custom fill:#3B3B3B,stroke:#B3B3B3,stroke-width:1px,color:#F5F5F5;
+class Quote,OrderChange,M custom;
 ```
 
 ### Company Management
