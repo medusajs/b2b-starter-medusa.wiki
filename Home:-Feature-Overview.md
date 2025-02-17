@@ -50,8 +50,8 @@ Key B2B modules include:
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     subgraph "Legend"
-      C["Core Module"]:::core;
-      M["Custom Module"]:::custom;
+      C["Core Model"]:::core;
+      M["Custom Model"]:::custom;
     end
     subgraph " "
 	    Company -->|has many| Employee
@@ -64,13 +64,13 @@ flowchart LR
     end
 
     %% Core entities with purple background
-    classDef core fill:#6D28D9,stroke:#B3B3B3,stroke-width:1px,color:#EDE9FE;
+    classDef core fill:#3B3B3B,stroke:#B3B3B3,stroke-width:1px,color:#F5F5F5;
     class Customer core;
     class Cart core;
     class CustomerGroup core;
 
     %% Custom entities with gray background
-    classDef custom fill:#3B3B3B,stroke:#B3B3B3,stroke-width:1px,color:#F5F5F5;
+    classDef custom fill:#6D28D9,stroke:#B3B3B3,stroke-width:1px,color:#EDE9FE;
     class Employee custom;
     class ApprovalSettings custom;
     class Approval custom;
@@ -85,8 +85,8 @@ flowchart LR
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     subgraph "Legend"
-        C["Core Module"]:::core;
-        M["Custom Module"]:::custom;
+        C["Core Model"]:::core;
+        M["Custom Model"]:::custom;
     end
     subgraph " "
         Quote --> |has one| Order
@@ -97,12 +97,12 @@ flowchart LR
     end
 
 %% Core entities with purple background
-classDef core fill:#6D28D9,stroke:#B3B3B3,stroke-width:1px,color:#EDE9FE;
-class Order,Customer,Cart,User,C core;
+classDef core fill:#3B3B3B,stroke:#B3B3B3,stroke-width:1px,color:#F5F5F5;
+class Order,OrderChange,Customer,Cart,User,C core;
 
 %% Custom entities with gray background
-classDef custom fill:#3B3B3B,stroke:#B3B3B3,stroke-width:1px,color:#F5F5F5;
-class Quote,OrderChange,M custom;
+classDef custom fill:#6D28D9,stroke:#B3B3B3,stroke-width:1px,color:#EDE9FE;
+class Quote,M custom;
 ```
 
 ### Company Management
