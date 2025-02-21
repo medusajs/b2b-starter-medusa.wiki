@@ -109,6 +109,8 @@ class Quote,M custom;
 
 **Functionality:** This feature enables customers to manage their company profiles and extend access to other employees.
 
+https://github.com/user-attachments/assets/cdf35aa7-538a-42e0-860c-da7e20859c17
+
 **Details:**
 
 - Create and manage company profiles with details like name, address, and contact information
@@ -129,6 +131,8 @@ class Quote,M custom;
 
 **Functionality:** Company administrators can assign spending limits to individual employees.
 
+https://github.com/user-attachments/assets/83015768-fab0-46b2-a934-e78fd0a676f9
+
 **Details:**
 
 - Control over employee purchasing
@@ -144,6 +148,8 @@ class Quote,M custom;
 
 **Functionality:** Enables customers to add multiple variants of a product to their cart simultaneously.
 
+https://github.com/user-attachments/assets/f6ec1127-e936-4bf1-917b-8a91073246ed
+
 **Details:**
 
 - Streamlines ordering process for B2B bulk purchases
@@ -155,6 +161,8 @@ class Quote,M custom;
 ### Quote Management
 
 **Functionality:** Facilitates communication and negotiation between customers and merchants regarding quotes.
+
+https://github.com/user-attachments/assets/f5a38902-a127-4b57-95ce-adcf2c9137db
 
 **Details:**
 
@@ -185,6 +193,8 @@ class Quote,M custom;
 ### Company Approvals
 
 **Functionality:** Requires company admin approval for cart finalization.
+
+https://github.com/user-attachments/assets/20f8c0c3-9290-4164-8072-e8dddb071d46
 
 **Details:**
 
